@@ -1,4 +1,4 @@
 1:"$Sreact.fragment"
-2:I[19947,["/semantic-toolkit-prototype/_next/static/chunks/f39035cc7527bc49.js","/semantic-toolkit-prototype/_next/static/chunks/ed41d1299a6551cf.js"],"default"]
-3:I[4581,["/semantic-toolkit-prototype/_next/static/chunks/f39035cc7527bc49.js","/semantic-toolkit-prototype/_next/static/chunks/ed41d1299a6551cf.js"],"default"]
-0:{"buildId":"MSs1V2dPsbcz8Vfc65EvB","rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"loading":null,"isPartial":false}
+2:I[39756,["/semantic-toolkit-prototype/_next/static/chunks/ff1a16fafef87110.js","/semantic-toolkit-prototype/_next/static/chunks/a2dfb6fc5208ab9b.js"],"default"]
+3:I[37457,["/semantic-toolkit-prototype/_next/static/chunks/ff1a16fafef87110.js","/semantic-toolkit-prototype/_next/static/chunks/a2dfb6fc5208ab9b.js"],"default"]
+0:{"buildId":"_tBrwCVw0Gloe7ssyTNbM","rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"loading":null,"isPartial":false}
